@@ -6,6 +6,11 @@ Group: 		Monitoring
 Url:		https://www.adaptive-enterprises.com.au/~d/software/pktstat/
 License: 	BSD
 Source0: 	http://www.adaptive-enterprises.com.au/~d/software/pktstat/%{name}-%{version}.tar.gz
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	libpcap-devel ncurses-devel
 
 %description
