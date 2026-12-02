@@ -1,9 +1,9 @@
 Summary: 	Displays a live list of active connections and what files are being transferred
 Name: 		pktstat
 Version:	1.8.5
-Release:	2
+Release:	3
 Group: 		Monitoring
-Url:		https://www.adaptive-enterprises.com.au/~d/software/pktstat/
+Url:		https://github.com/dleonard0/pktstat
 License: 	BSD
 Source0: 	http://www.adaptive-enterprises.com.au/~d/software/pktstat/%{name}-%{version}.tar.gz
 BuildRequires:	autoconf
