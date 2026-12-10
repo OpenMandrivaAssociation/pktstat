@@ -6,10 +6,9 @@ Group: 		Monitoring
 Url:		https://github.com/dleonard0/pktstat
 License: 	BSD
 Source0: 	http://www.adaptive-enterprises.com.au/~d/software/pktstat/%{name}-%{version}.tar.gz
+Patch0:		pktstat-1.8.5-printw.patch
 BuildRequires:	autoconf
 BuildRequires:	automake
-BuildRequires:	libtool-base
-BuildRequires:	slibtool
 BuildRequires:	make
 BuildRequires:	pkgconfig(libpcap)
 BuildRequires:	ncurses-devel
@@ -23,9 +22,12 @@ can see what just happened. Also accepts filter expressions.
 
 %prep
 %setup -q
+%autopatch -p1
 
 %build
-%configure2_5x
+# AC_PROG_CC selects -std=gnu23, which rejects this K&R source.
+export CFLAGS="%{optflags} -std=gnu17"
+%configure
 %make
 
 %install

@@ -1,0 +1,11 @@
+--- a/display.c	2026-12-10 10:40:26.027619545 +0100
++++ b/display.c	2026-12-10 10:40:26.029233450 +0100
+@@ -669,7 +669,7 @@
+ 			attron(A_REVERSE);
+ 		printw("%c", h->name[0]);
+ 		attroff(A_UNDERLINE);
+-		printw((char *)h->name + 1);
++		printw("%s", (char *)h->name + 1);
+ 		attrset(0);
+ 		printw(" ");
+ 	}
