@@ -11,7 +11,8 @@ BuildRequires:	automake
 BuildRequires:	libtool-base
 BuildRequires:	slibtool
 BuildRequires:	make
-BuildRequires:	libpcap-devel ncurses-devel
+BuildRequires:	pkgconfig(libpcap)
+BuildRequires:	ncurses-devel
 
 %description
 Display a real-time list of active connections seen on a network interface, 
